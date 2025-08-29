@@ -43,4 +43,4 @@ Participating in more hackathons and adding advanced projects.
 📬 Contact
 
 If you’re interested in connecting or collaborating, reach me on:
-Twitter: [@Jakaria_2077]
+Twitter: [https://x.com/Jakaria_2077]
